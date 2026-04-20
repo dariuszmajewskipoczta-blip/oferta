@@ -1,0 +1,491 @@
+<!-- wp:kadence/rowlayout {"uniqueID":"1793_a5166f-dc","columns":1,"colLayout":"equal","bgColor":"palette7","overlayOpacity":20,"overlayBlendMode":"multiply","align":"full","bottomSep":"sltl","inheritMaxWidth":true,"bgColorClass":"theme-palette7","gradient":"linear-gradient(135deg,var(\u002d\u002dglobal-palette9,#ffffff) 41%,var(\u002d\u002dglobal-palette7,#eef2f5) 100%)","padding":["sm","","xl",""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"1793_de0757-d7","margin":["lg","","",""],"kbVersion":2,"className":"inner-column-1"} -->
+<div class="wp-block-kadence-column kadence-column1793_de0757-d7 inner-column-1"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"1793_3c0396-b4","align":"center","color":"palette3","fontWeight":"700","margin":["0","","xxs",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette3","fontSize":["xl","",""],"fontHeight":[1.1,"",""]} -->
+<h2 class="kt-adv-heading1793_3c0396-b4 wp-block-kadence-advancedheading has-theme-palette-3-color has-text-color" data-kb-block="kb-adv-heading1793_3c0396-b4">Produkcja wideo i animacji,<br>która napędza wzrost Twojego biznesu</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_1f035a-d8","align":"center","color":"palette4","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette4","htmlTag":"p","className":"has-sm-font-size"} -->
+<p class="kt-adv-heading1793_1f035a-d8 has-sm-font-size wp-block-kadence-advancedheading has-theme-palette-4-color has-text-color" data-kb-block="kb-adv-heading1793_1f035a-d8">Flipside Studio Filmowe specjalizuje się w kompleksowej produkcji wideo dla sektora <strong>B2B</strong>.<br>Obsługujemy korporacje, średnie przedsiębiorstwa oraz innowacyjne firmy z takich branż jak IT, finanse, produkcja czy retail. Projektujemy i realizujemy skuteczne filmy korporacyjne, animacje, materiały employer brandingowe oraz podcasty wideo, które wspierają sprzedaż i marketing.</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://flipside.pl/portfolio/">Zobacz Nasze portfolio</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://flipside.pl/kontakt/">Umów 20-min konsultację</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"1793_ffff5e-71","columns":3,"tabletLayout":"row","collapseGutter":"none","customRowGutter":[0,"",""],"columnGutter":"none","customGutter":[0,"",""],"colLayout":"equal","bgColor":"palette9","align":"full","columnsInnerHeight":true,"inheritMaxWidth":true,"bgColorClass":"theme-palette9","padding":["0","","0",""],"kbVersion":2,"kadenceBlockCSS":"selector .gray-img {\n  opacity: 0.2;\n}"} -->
+<!-- wp:kadence/column {"id":2,"borderWidth":["","","",""],"uniqueID":"1793_111e04-62","textAlign":["",null,""],"padding":["xl","md","xl","md"],"borderStyle":[{"top":["palette8","",0],"right":["palette7","",1],"bottom":["palette8","",0],"left":["palette8","",0],"unit":"px"}],"tabletBorderStyle":[{"top":["palette7","",0],"right":["palette7","",0],"bottom":["palette7","",1],"left":["palette7","",0],"unit":""}],"mobileBorderStyle":[{"top":["","",""],"right":["","",0],"bottom":["palette7","",1],"left":["","",""],"unit":""}],"kbVersion":2,"className":"inner-column-2"} -->
+<div class="wp-block-kadence-column kadence-column1793_111e04-62 inner-column-2"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"align":"center","id":2720,"imgMaxWidth":100,"sizeSlug":"full","linkDestination":"none","uniqueID":"1793_fda54c-c3","marginDesktop":["","","0",""]} -->
+<div class="wp-block-kadence-image kb-image1793_fda54c-c3"><figure class="aligncenter size-full"><img src="https://flipside.pl/wp-content/uploads/2026/01/ikona_komputer.png" alt="Produkcja wideo i animacji dla Tech &amp; SaaS - explainer wideo" class="kb-img wp-image-2720"/></figure></div>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_7d48fd-9f","align":"center","color":"palette3","margin":["xs","","",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette3","fontSize":[26,"",""],"fontHeight":[1.2,"",""]} -->
+<h2 class="kt-adv-heading1793_7d48fd-9f wp-block-kadence-advancedheading has-theme-palette-3-color has-text-color" data-kb-block="kb-adv-heading1793_7d48fd-9f">Edukacja i Onboarding (Tutoriale &amp; Explainery)</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_8cef12-76","align":"center","color":"palette5","margin":["","","0",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette5","htmlTag":"p"} -->
+<p class="kt-adv-heading1793_8cef12-76 wp-block-kadence-advancedheading has-theme-palette-5-color has-text-color" data-kb-block="kb-adv-heading1793_8cef12-76">Zmniejsz obciążenie supportu. Tworzymy serie tutoriali i animacje typu explainer, które sprawiają, że Twój skomplikowany software staje się intuicyjny dla każdego nowego użytkownika</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"id":2,"borderWidth":["","","",""],"uniqueID":"1793_a5e816-9d","padding":["xl","md","xl","md"],"borderStyle":[{"top":["palette8","",0],"right":["palette7","",1],"bottom":["palette8","",0],"left":["palette8","",0],"unit":"px"}],"tabletBorderStyle":[{"top":["","",0],"right":["","",0],"bottom":["palette7","",1],"left":["","",0],"unit":""}],"mobileBorderStyle":[{"top":["","",""],"right":["","",0],"bottom":["palette7","",1],"left":["","",""],"unit":""}],"kbVersion":2,"className":"inner-column-2"} -->
+<div class="wp-block-kadence-column kadence-column1793_a5e816-9d inner-column-2"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"align":"center","id":2694,"imgMaxWidth":100,"sizeSlug":"full","linkDestination":"none","uniqueID":"1793_a1323d-70","marginDesktop":["","","0",""]} -->
+<div class="wp-block-kadence-image kb-image1793_a1323d-70"><figure class="aligncenter size-full"><img src="https://flipside.pl/wp-content/uploads/2026/01/ikona_podcast_wideo2.png" alt="studio filmowe wroclaw - podcast studio" class="kb-img wp-image-2694"/></figure></div>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_eaab81-a2","align":"center","color":"palette3","margin":["xs","","",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette3","fontSize":[26,"",""],"fontHeight":[1.2,"",""]} -->
+<h2 class="kt-adv-heading1793_eaab81-a2 wp-block-kadence-advancedheading has-theme-palette-3-color has-text-color" data-kb-block="kb-adv-heading1793_eaab81-a2">Autorytet i Personal Branding (Podcasty &amp; Vlogi)</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_fa36aa-af","align":"center","color":"palette5","margin":["","","0",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette5","htmlTag":"p"} -->
+<p class="kt-adv-heading1793_fa36aa-af wp-block-kadence-advancedheading has-theme-palette-5-color has-text-color" data-kb-block="kb-adv-heading1793_fa36aa-af">Zostań liderem opinii w swojej niszy. Wykorzystaj nasze studio we Wrocławiu do nagrania podcastu wideo w kinowej jakości Blackmagic. My zajmiemy się montażem i przygotowaniem 'shortsów' na LinkedIn</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"id":2,"borderWidth":["","","",""],"uniqueID":"1793_be3d76-cf","padding":["xl","md","xl","md"],"borderStyle":[{"top":["palette8","",""],"right":["palette8","",0],"bottom":["palette8","",""],"left":["palette8","",""],"unit":"px"}],"tabletBorderStyle":[{"top":["","",0],"right":["","",0],"bottom":["","",0],"left":["","",0],"unit":""}],"mobileBorderStyle":[{"top":["","",0],"right":["","",0],"bottom":["","",0],"left":["","",0],"unit":""}],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column1793_be3d76-cf"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"align":"center","id":2722,"imgMaxWidth":100,"sizeSlug":"full","linkDestination":"none","uniqueID":"1793_4b9ee5-e0","marginDesktop":["","","0",""]} -->
+<div class="wp-block-kadence-image kb-image1793_4b9ee5-e0"><figure class="aligncenter size-full"><img src="https://flipside.pl/wp-content/uploads/2026/01/zaufanie_konwersja.png" alt="Produkcja wideo i animacji dla Tech &amp; SaaS - zaufanie i konwersja" class="kb-img wp-image-2722"/></figure></div>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_f211eb-db","align":"center","color":"palette3","margin":["xs","","",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette3","fontSize":[26,"",""],"fontHeight":[1.2,"",""]} -->
+<h2 class="kt-adv-heading1793_f211eb-db wp-block-kadence-advancedheading has-theme-palette-3-color has-text-color" data-kb-block="kb-adv-heading1793_f211eb-db">Zaufanie i Konwersja<br>(Case Studies &amp; Demo)</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_509d35-14","align":"center","color":"palette5","margin":["","","0",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette5","htmlTag":"p"} -->
+<p class="kt-adv-heading1793_509d35-14 wp-block-kadence-advancedheading has-theme-palette-5-color has-text-color" data-kb-block="kb-adv-heading1793_509d35-14">Pokaż realną wartość. Realizujemy wideo wywiady z Twoimi klientami, które budują społeczne potwierdzenie słuszności i przekonują niezdecydowanych do zakupu</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"1793_8b5d42-bb","columns":1,"columnGutter":"wider","tabletGutter":"default","customGutter":[64,32,""],"colLayout":"equal","bgColor":"palette7","align":"full","verticalAlignment":"middle","tabletPadding":["lg","","lg",""],"inheritMaxWidth":true,"bgColorClass":"theme-palette7","padding":["xl","","xl",""],"kbVersion":2} -->
+<!-- wp:kadence/column {"id":2,"borderWidth":["","","",""],"uniqueID":"1793_4b5888-cb","textAlign":["left","",""],"direction":["vertical","",""],"gutter":[0,"",""],"gutterVariable":["custom","",""],"kbVersion":2,"className":"inner-column-2"} -->
+<div class="wp-block-kadence-column kadence-column1793_4b5888-cb kb-section-dir-vertical inner-column-2"><div class="kt-inside-inner-col"><!-- wp:kadence/testimonials {"uniqueID":"1793_70c53a-e1","style":"bubble","layout":"carousel","gap":[85,"",""],"containerMaxWidth":680,"containerBackground":"palette9","mediaStyles":[{"width":60,"backgroundSize":"cover","background":"","backgroundOpacity":1,"border":"","borderRadius":"","borderWidth":["","","",""],"padding":["","","",""],"margin":["","","",""],"ratio":""}],"mediaPadding":[0,0,0,0],"mediaBorderStyle":[{"top":["","",0],"right":["","",0],"bottom":["","",0],"left":["","",0],"unit":"px"}],"titleFont":[{"color":"","level":2,"size":["","",""],"sizetype":"px","lineHeight":["","",""],"linetype":"px","letterSpacing":"","textTransform":"","family":"","google":false,"style":"","weight":"","variant":"","subset":"","loadGoogle":true,"padding":["","","",""],"margin":["","","",""]}],"ratingStyles":[{"color":"#ffd700","size":16,"margin":["","","",""],"iconSpacing":"","icon":"fas_star","stroke":2}],"kbVersion":2} -->
+<!-- wp:kadence/testimonial {"uniqueID":"1793_d4111e-68","url":"https://flipside.pl/wp-content/uploads/2026/01/Michal_Sadowski.jpg","id":2863,"alt":"Michał Sadowski","subtype":"jpeg","title":"\u0022Flipside to współautor naszych największych sukcesów związanych z produkcją treści wideo.","content":"Realizowane przez Flipside klipy obejrzały już setki tysięcy interneutów i na stałe zagościły w naszej strategii marketingowej na najbliższe lata. Polecam wszystkim, tym bardziej że sam mam zamiar współpracować z tymi ludźmi jak najdłużej\u0022","name":"Michał Sadowski","occupation":"Brand24","sizes":{"thumbnail":{"height":150,"width":150,"url":"https://flipside.pl/wp-content/uploads/2026/01/Michal_Sadowski-150x150.jpg","orientation":"landscape"},"medium":{"height":300,"width":300,"url":"https://flipside.pl/wp-content/uploads/2026/01/Michal_Sadowski-300x300.jpg","orientation":"landscape"},"full":{"url":"https://flipside.pl/wp-content/uploads/2026/01/Michal_Sadowski.jpg","height":889,"width":889,"orientation":"landscape"}}} /-->
+
+<!-- wp:kadence/testimonial {"uniqueID":"1793_0243b3-6b","url":"https://flipside.pl/wp-content/uploads/2026/01/Damian.jpg","id":2906,"alt":"Damian","subtype":"jpeg","title":"\u0022Szalona ekipa do zadań specjalnych z ogromną dawką doświadczenia.","content":"Zawsze gotowi na briefy, zawsze w terminie dowożą produkcję\u0022","name":"Damian Tokarczyk","occupation":"OX Media","sizes":{"thumbnail":{"height":150,"width":150,"url":"https://flipside.pl/wp-content/uploads/2026/01/Damian-150x150.jpg","orientation":"landscape"},"full":{"url":"https://flipside.pl/wp-content/uploads/2026/01/Damian.jpg","height":200,"width":200,"orientation":"landscape"}}} /-->
+
+<!-- wp:kadence/testimonial {"uniqueID":"1793_ecc7e9-a9","url":"https://flipside.pl/wp-content/uploads/2026/01/gabriela_malecka.jpg","id":2908,"alt":"Gabriela","subtype":"jpeg","title":"\u0022Sprawnie i bezproblemowo, tak można opisać współpracę z Flipside.","content":"Z takimi ludźmi aż miło się pracuje. Polecam\u0022","name":"Gabriela Małecka","occupation":"JWP Rzecznicy Patentowi","sizes":{"thumbnail":{"height":150,"width":150,"url":"https://flipside.pl/wp-content/uploads/2026/01/gabriela_malecka-150x150.jpg","orientation":"landscape"},"medium":{"height":300,"width":300,"url":"https://flipside.pl/wp-content/uploads/2026/01/gabriela_malecka-300x300.jpg","orientation":"landscape"},"full":{"url":"https://flipside.pl/wp-content/uploads/2026/01/gabriela_malecka.jpg","height":459,"width":459,"orientation":"landscape"}}} /-->
+
+<!-- wp:kadence/testimonial {"uniqueID":"1793_86a6ff-35","url":"https://flipside.pl/wp-content/uploads/2026/01/Asia.jpg","id":2907,"alt":"Asia","subtype":"jpeg","title":"\u0022Współpraca z Flipside była dla nas czystą przyjenością.","content":"Ich profesjonalizm i odpowiednia obsługa klienta spełniły nasze wszelkie oczekiwania oraz pomogły stworzyć film zgodny z naszymi wymogami. Od teraz komunikowanie o funkcjonalnościach naszego portalu stało się dla nas łatwiejsze\u0022","name":"Asia Przybylska","occupation":"Fundament NGO","sizes":{"thumbnail":{"height":150,"width":150,"url":"https://flipside.pl/wp-content/uploads/2026/01/Asia-150x150.jpg","orientation":"landscape"},"full":{"url":"https://flipside.pl/wp-content/uploads/2026/01/Asia.jpg","height":225,"width":225,"orientation":"landscape"}}} /-->
+<!-- /wp:kadence/testimonials --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_574a8f-d1","align":"center","color":"palette3","fontWeight":"700","margin":["0","","xxs",""],"padding":["3xl","","",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette3","fontSize":["xl","",""],"fontHeight":[1.1,"",""]} -->
+<h2 class="kt-adv-heading1793_574a8f-d1 wp-block-kadence-advancedheading has-theme-palette-3-color has-text-color" data-kb-block="kb-adv-heading1793_574a8f-d1">Twój Content Engine w 4 prostych krokach</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"1793_f0583c-30","columns":4,"collapseGutter":"none","customRowGutter":[0,"",""],"columnGutter":"none","customGutter":[0,"",""],"colLayout":"equal","bgColor":"palette9","align":"full","columnsInnerHeight":true,"inheritMaxWidth":true,"bgColorClass":"theme-palette9","padding":["0","",79,""],"kbVersion":2,"kadenceBlockCSS":"selector .gray-img {\n  opacity: 0.2;\n}"} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"1793_b955d8-89","textAlign":["",null,""],"padding":["xl","md","xl","md"],"borderStyle":[{"top":["palette8","",0],"right":["palette7","",1],"bottom":["palette8","",0],"left":["palette8","",0],"unit":"px"}],"tabletBorderStyle":[{"top":["palette7","",0],"right":["palette7","",0],"bottom":["palette7","",1],"left":["palette7","",0],"unit":""}],"mobileBorderStyle":[{"top":["","",""],"right":["","",0],"bottom":["palette7","",1],"left":["","",""],"unit":""}],"kbVersion":2,"className":"inner-column-2"} -->
+<div class="wp-block-kadence-column kadence-column1793_b955d8-89 inner-column-2"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"align":"center","id":2916,"imgMaxWidth":100,"linkDestination":"none","uniqueID":"1793_549b11-97","marginDesktop":["","","0",""]} -->
+<div class="wp-block-kadence-image kb-image1793_549b11-97"><figure class="aligncenter"><img src="https://flipside.pl/wp-content/uploads/2026/01/produkcja-wideo-i-animacji-dla-tech-saas-02.png" alt="produkcja wideo i animacji dla tech &amp; saas liczba 1 i lista" class="kb-img wp-image-2916"/></figure></div>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_3a1134-77","align":"center","color":"palette3","margin":["xs","","",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette3","fontSize":[26,"",""],"fontHeight":[1.2,"",""]} -->
+<h2 class="kt-adv-heading1793_3a1134-77 wp-block-kadence-advancedheading has-theme-palette-3-color has-text-color" data-kb-block="kb-adv-heading1793_3a1134-77">Sprint Planning</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_2dcdcc-d7","align":"center","color":"palette5","margin":["","","0",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette5","htmlTag":"p"} -->
+<p class="kt-adv-heading1793_2dcdcc-d7 wp-block-kadence-advancedheading has-theme-palette-5-color has-text-color" data-kb-block="kb-adv-heading1793_2dcdcc-d7">Ustalamy tematy i cele na cały miesiąc (30 min).</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"id":2,"borderWidth":["","","",""],"uniqueID":"1793_961db2-61","padding":["xl","md","xl","md"],"borderStyle":[{"top":["palette8","",0],"right":["palette7","",1],"bottom":["palette8","",0],"left":["palette8","",0],"unit":"px"}],"tabletBorderStyle":[{"top":["","",0],"right":["","",0],"bottom":["palette7","",1],"left":["","",0],"unit":""}],"mobileBorderStyle":[{"top":["","",""],"right":["","",0],"bottom":["palette7","",1],"left":["","",""],"unit":""}],"kbVersion":2,"className":"inner-column-2"} -->
+<div class="wp-block-kadence-column kadence-column1793_961db2-61 inner-column-2"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"align":"center","id":2917,"imgMaxWidth":100,"linkDestination":"none","uniqueID":"1793_7476a1-7e","marginDesktop":["","","0",""]} -->
+<div class="wp-block-kadence-image kb-image1793_7476a1-7e"><figure class="aligncenter"><img src="https://flipside.pl/wp-content/uploads/2026/01/produkcja-wideo-i-animacji-dla-tech-saas-03.png" alt="produkcja wideo i animacji dla tech &amp; saas liczba 1 i kamera" class="kb-img wp-image-2917"/></figure></div>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_826756-a5","align":"center","color":"palette3","margin":["xs","","",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette3","fontSize":[26,"",""],"fontHeight":[1.2,"",""]} -->
+<h2 class="kt-adv-heading1793_826756-a5 wp-block-kadence-advancedheading has-theme-palette-3-color has-text-color" data-kb-block="kb-adv-heading1793_826756-a5">Dzień Produkcji</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_0ca031-c4","align":"center","color":"palette5","margin":["","","0",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette5","htmlTag":"p"} -->
+<p class="kt-adv-heading1793_0ca031-c4 wp-block-kadence-advancedheading has-theme-palette-5-color has-text-color" data-kb-block="kb-adv-heading1793_0ca031-c4">Nagrywamy wszystko blokowo w studiu lub u Ciebie.</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"id":3,"borderWidth":["","","",""],"uniqueID":"1793_dada57-b9","padding":["xl","md","xl","md"],"borderStyle":[{"top":["palette8","",""],"right":["palette8","",0],"bottom":["palette8","",""],"left":["palette8","",""],"unit":"px"}],"tabletBorderStyle":[{"top":["","",0],"right":["","",0],"bottom":["","",0],"left":["","",0],"unit":""}],"mobileBorderStyle":[{"top":["","",0],"right":["","",0],"bottom":["","",0],"left":["","",0],"unit":""}],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column1793_dada57-b9"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"align":"center","id":2918,"imgMaxWidth":100,"linkDestination":"none","uniqueID":"1793_37b713-16","marginDesktop":["","","0",""]} -->
+<div class="wp-block-kadence-image kb-image1793_37b713-16"><figure class="aligncenter"><img src="https://flipside.pl/wp-content/uploads/2026/01/produkcja-wideo-i-animacji-dla-tech-saas-04.png" alt="produkcja wideo i animacji dla tech &amp; saas liczba 3 i komputer" class="kb-img wp-image-2918"/></figure></div>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_2027cf-85","align":"center","color":"palette3","margin":["xs","","",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette3","fontSize":[26,"",""],"fontHeight":[1.2,"",""]} -->
+<h2 class="kt-adv-heading1793_2027cf-85 wp-block-kadence-advancedheading has-theme-palette-3-color has-text-color" data-kb-block="kb-adv-heading1793_2027cf-85">Postprodukcja</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_c1a1ef-ad","align":"center","color":"palette5","margin":["","","0",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette5","htmlTag":"p"} -->
+<p class="kt-adv-heading1793_c1a1ef-ad wp-block-kadence-advancedheading has-theme-palette-5-color has-text-color" data-kb-block="kb-adv-heading1793_c1a1ef-ad">Montaż, animacje i formatowanie pod social media.</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"id":3,"borderWidth":["","","",""],"uniqueID":"1793_0a1471-e9","padding":["xl","md","xl","md"],"borderStyle":[{"top":["palette8","",""],"right":["palette8","",0],"bottom":["palette8","",""],"left":["palette8","",""],"unit":"px"}],"tabletBorderStyle":[{"top":["","",0],"right":["","",0],"bottom":["","",0],"left":["","",0],"unit":""}],"mobileBorderStyle":[{"top":["","",0],"right":["","",0],"bottom":["","",0],"left":["","",0],"unit":""}],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column1793_0a1471-e9"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"align":"center","id":2919,"imgMaxWidth":100,"linkDestination":"none","uniqueID":"1793_46b5b2-76","marginDesktop":["","","0",""]} -->
+<div class="wp-block-kadence-image kb-image1793_46b5b2-76"><figure class="aligncenter"><img src="https://flipside.pl/wp-content/uploads/2026/01/produkcja-wideo-i-animacji-dla-tech-saas-05.png" alt="produkcja wideo i animacji dla tech &amp; saas liczba 4 i statystyki" class="kb-img wp-image-2919"/></figure></div>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_287e2c-81","align":"center","color":"palette3","margin":["xs","","",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette3","fontSize":[26,"",""],"fontHeight":[1.2,"",""]} -->
+<h2 class="kt-adv-heading1793_287e2c-81 wp-block-kadence-advancedheading has-theme-palette-3-color has-text-color" data-kb-block="kb-adv-heading1793_287e2c-81">Publikacja i Wyniki</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_830203-dc","align":"center","color":"palette5","margin":["","","0",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette5","htmlTag":"p"} -->
+<p class="kt-adv-heading1793_830203-dc wp-block-kadence-advancedheading has-theme-palette-5-color has-text-color" data-kb-block="kb-adv-heading1793_830203-dc">Dostajesz gotową paczkę plików i analizujemy efekt.</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"1793_c6e286-cb","columns":1,"colLayout":"equal","bgColor":"palette1","align":"full","firstColumnWidth":0,"secondColumnWidth":0,"thirdColumnWidth":0,"fourthColumnWidth":0,"fifthColumnWidth":0,"sixthColumnWidth":0,"inheritMaxWidth":true,"bgColorClass":"theme-palette1","padding":["xl","","md",""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"1793_337c33-69","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column1793_337c33-69"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"1793_c82d8e-d7","colLayout":"row","padding":["","","",""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"1793_03ff66-f0","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column1793_03ff66-f0"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"1793_96636a-0c","align":"center","color":"palette9","typography":"var( \u002d\u002dglobal-heading-font-family, inherit )","margin":["0","","0",""],"markLineType":"","markColor":"palette2","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"none","colorClass":"theme-palette9","fontSize":["lg","",""],"fontHeight":[1.1,"",""],"maxWidth":[750,"",""]} -->
+<h2 class="kt-adv-heading1793_96636a-0c wp-block-kadence-advancedheading has-theme-palette-9-color has-text-color" data-kb-block="kb-adv-heading1793_96636a-0c">Produkcja wideo dla Biznesu:<br>od pojedynczych realizacji po stały Abonament</h2>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"id":2,"borderWidth":["","","",""],"uniqueID":"1793_9f5825-f1","justifyContent":[null,"",""],"verticalAlignment":"top","mobilePadding":["0","","",""],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column1793_9f5825-f1"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"1793_e627af-35","align":"center","color":"palette9","typography":"var( \u002d\u002dglobal-body-font-family, inherit )","fontWeight":"300","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette9","htmlTag":"p","maxWidth":[700,"",""]} -->
+<p class="kt-adv-heading1793_e627af-35 wp-block-kadence-advancedheading has-theme-palette-9-color has-text-color" data-kb-block="kb-adv-heading1793_e627af-35">Tworzymy materiały, które sprzedają, edukują i budują wizerunek.<br>Potrzebujesz <strong>filmu promocyjnego, animacji, reklamy, relacji z eventu lub profesjonalnego szkolenia wideo?</strong><br><br>Jesteśmy elastyczni. Możesz zlecić nam <strong>pojedynczy projekt</strong>, kiedy potrzebujesz "tylko jednego filmu", lub podjąć stałą współpracę, by zapewnić firmie regularny content. Niezależnie od modelu – dostajesz jakość kinową i pełne wsparcie studia.</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+<div class="wp-block-buttons"><!-- wp:button {"textAlign":"center","backgroundColor":"theme-palette9","textColor":"theme-palette1","style":{"elements":{"link":{"color":{"text":"var:preset|color|theme-palette1"}}}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-theme-palette-1-color has-theme-palette-9-background-color has-text-color has-background has-link-color has-text-align-center wp-element-button" href="https://flipside.pl/kontakt/">Wyceń Swój projekt</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"1793_6ee6e9-2d","columns":1,"colLayout":"equal","bgColor":"palette8","align":"full","firstColumnWidth":0,"secondColumnWidth":0,"thirdColumnWidth":0,"fourthColumnWidth":0,"fifthColumnWidth":0,"sixthColumnWidth":0,"inheritMaxWidth":true,"bgColorClass":"theme-palette8","padding":["xl","","md",""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"1793_2883da-5e","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column1793_2883da-5e"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"1793_691f2d-44","align":"center","color":"palette3","typography":"var( \u002d\u002dglobal-heading-font-family, inherit )","margin":["0","","0",""],"markLineType":"","markColor":"palette2","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"none","colorClass":"theme-palette3","fontSize":["lg","",""],"fontHeight":[1.1,"",""],"maxWidth":[750,"",""]} -->
+<h2 class="kt-adv-heading1793_691f2d-44 wp-block-kadence-advancedheading has-theme-palette-3-color has-text-color" data-kb-block="kb-adv-heading1793_691f2d-44">Interesuje cię stała współpraca?<br>Sprawdź pakiety abonamentowe.</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"1793_2f74ef-31","columns":3,"tabletLayout":"last-row","collapseGutter":"wider","customRowGutter":[60,"",""],"customGutter":[32,"",""],"colLayout":"equal","padding":["xl","","md",""],"kbVersion":2} -->
+<!-- wp:kadence/column {"background":"palette9","borderWidth":["","","",""],"borderRadius":[20,20,20,20],"uniqueID":"1793_5bc678-1d","padding":["lg","lg","lg","lg"],"mobilePadding":["sm","sm","sm","sm"],"borderStyle":[{"top":["palette7","",1],"right":["palette7","",1],"bottom":["palette7","",1],"left":["palette7","",1],"unit":"px"}],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column1793_5bc678-1d"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"level":3,"uniqueID":"1793_59cb5d-e4","align":"center","color":"palette1","typography":"var( \u002d\u002dglobal-heading-font-family, inherit )","margin":["","","sm",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","colorClass":"theme-palette1","fontSize":["md","",""],"fontHeight":[1.1,"",""]} -->
+<h3 class="kt-adv-heading1793_59cb5d-e4 wp-block-kadence-advancedheading has-theme-palette-1-color has-text-color" data-kb-block="kb-adv-heading1793_59cb5d-e4">Pakiet CORE<br><br>Fundament regularności</h3>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_1061a1-66","align":"center","color":"palette1","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette1","htmlTag":"span","fontSize":["md","",""],"fontHeight":[1.2,"",""]} -->
+<span class="kt-adv-heading1793_1061a1-66 wp-block-kadence-advancedheading has-theme-palette-1-color has-text-color" data-kb-block="kb-adv-heading1793_1061a1-66">od 4 tyś / miesięcznie</span>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/spacer {"spacerHeight":35,"dividerColor":"palette6","dividerWidth":100,"uniqueID":"1793_4065bd-b0"} -->
+<div class="wp-block-kadence-spacer aligncenter kt-block-spacer-1793_4065bd-b0"><div class="kt-block-spacer kt-block-spacer-halign-center"><hr class="kt-divider"/></div></div>
+<!-- /wp:kadence/spacer -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_0bc97f-b9","color":"palette5","margin":["xs","","xxs",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette5","htmlTag":"p"} -->
+<p class="kt-adv-heading1793_0bc97f-b9 wp-block-kadence-advancedheading has-theme-palette-5-color has-text-color" data-kb-block="kb-adv-heading1793_0bc97f-b9">Idealny dla firm, które chcą profesjonalnie zaistnieć na LinkedIn i YouTube.</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:paragraph -->
+<p><strong>Cel:</strong> Stała obecność marki bez angażowania zespołu w montaż.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:kadence/spacer {"spacerHeight":35,"dividerColor":"palette6","dividerWidth":100,"uniqueID":"1793_091eaa-00"} -->
+<div class="wp-block-kadence-spacer aligncenter kt-block-spacer-1793_091eaa-00"><div class="kt-block-spacer kt-block-spacer-halign-center"><hr class="kt-divider"/></div></div>
+<!-- /wp:kadence/spacer -->
+
+<!-- wp:kadence/advancedheading {"level":4,"uniqueID":"1793_ebd2c6-3b","align":"left","color":"palette6","typography":"var( \u002d\u002dglobal-heading-font-family, inherit )","fontWeight":"400","margin":["","","xs",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"capitalize","colorClass":"theme-palette6","fontSize":[18,"",""],"fontHeight":[1,"",""]} -->
+<h4 class="kt-adv-heading1793_ebd2c6-3b wp-block-kadence-advancedheading has-theme-palette-6-color has-text-color" data-kb-block="kb-adv-heading1793_ebd2c6-3b">Zakres (miesięcznie):</h4>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/iconlist {"listStyles":[{"size":["","",""],"sizeType":"px","lineHeight":["","",""],"lineType":"px","letterSpacing":"","family":"var( \u002d\u002dglobal-body-font-family, inherit )","google":false,"style":"normal","weight":"300","variant":"","subset":"","loadGoogle":true,"color":"palette5","textTransform":""}],"uniqueID":"1793_d965f5-2d","iconSize":[13,"",""],"icon":"fas_check-circle","width":3.5,"color":"palette6","borderRadius":50,"padding":1,"borderWidth":0,"style":"stacked"} -->
+<div class="wp-block-kadence-iconlist kt-svg-icon-list-items kt-svg-icon-list-items1793_d965f5-2d kt-svg-icon-list-columns-1 alignnone"><ul class="kt-svg-icon-list"><!-- wp:kadence/listitem {"uniqueID":"1793_9cd33e-3e"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_9cd33e-3e"><span data-name="USE_PARENT_DEFAULT_ICON" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text">1 dzień nagraniowy (studio Wrocław lub Twoje biuro)</span></li>
+<!-- /wp:kadence/listitem -->
+
+<!-- wp:kadence/listitem {"uniqueID":"1793_0c7274-aa"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_0c7274-aa"><span data-name="USE_PARENT_DEFAULT_ICON" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text">Plan tematów + krótkie scenariusze</span></li>
+<!-- /wp:kadence/listitem -->
+
+<!-- wp:kadence/listitem {"uniqueID":"1793_980217-39"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_980217-39"><span data-name="USE_PARENT_DEFAULT_ICON" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text">1 główny materiał (vlog/wywiad/webinar) do 15 min</span></li>
+<!-- /wp:kadence/listitem -->
+
+<!-- wp:kadence/listitem {"uniqueID":"1793_b4a496-8a"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_b4a496-8a"><span data-name="USE_PARENT_DEFAULT_ICON" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text"><strong>4 klipy social media</strong> (LinkedIn/Shorts/Reels) z napisami</span></li>
+<!-- /wp:kadence/listitem -->
+
+<!-- wp:kadence/listitem {"uniqueID":"1793_1692ee-ef"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_1692ee-ef"><span data-name="USE_PARENT_DEFAULT_ICON" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text">Pełna postprodukcja audio i korekcja barwna</span></li>
+<!-- /wp:kadence/listitem --></ul></div>
+<!-- /wp:kadence/iconlist -->
+
+<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"1793_a76116-f6","margin":[{"desk":["0","","",""],"tablet":["","","",""],"mobile":["","","",""]}],"vAlign":"top"} -->
+<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btns1793_a76116-f6"><!-- wp:kadence/singlebtn {"uniqueID":"1793_9f7a8e-08","text":"Startuję z CORE – umów konsultację","link":"https://flipside.pl/kontakt/","widthType":"full","margin":["xs","","",""],"tabletMargin":["","","","0"],"inheritStyles":"inherit","typography":[{"size":["","",""],"sizeType":"px","lineHeight":["","",""],"lineType":"","letterSpacing":[1,"",""],"letterType":"px","textTransform":"","family":"","google":"","style":"","weight":"","variant":"","subset":"","loadGoogle":true}]} /--></div>
+<!-- /wp:kadence/advancedbtn --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"background":"palette3","borderWidth":["","","",""],"borderRadius":[20,20,20,20],"uniqueID":"1793_71d502-b8","padding":["lg","lg","lg","lg"],"mobilePadding":["sm","sm","sm","sm"],"borderStyle":[{"top":["palette2","",1],"right":["palette2","",1],"bottom":["palette2","",1],"left":["palette2","",1],"unit":"px"}],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column1793_71d502-b8"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"level":3,"uniqueID":"1793_b1b71b-15","align":"center","color":"palette9","typography":"var( \u002d\u002dglobal-heading-font-family, inherit )","margin":["","","sm",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","colorClass":"theme-palette9","fontSize":["md","",""],"fontHeight":[1.1,"",""]} -->
+<h3 class="kt-adv-heading1793_b1b71b-15 wp-block-kadence-advancedheading has-theme-palette-9-color has-text-color" data-kb-block="kb-adv-heading1793_b1b71b-15">Pakiet GROWTH<br><br>SILNIK ZASIĘGÓW</h3>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_d52260-a9","align":"center","color":"palette9","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette9","htmlTag":"span","fontSize":["md","",""],"fontHeight":[1.2,"",""]} -->
+<span class="kt-adv-heading1793_d52260-a9 wp-block-kadence-advancedheading has-theme-palette-9-color has-text-color" data-kb-block="kb-adv-heading1793_d52260-a9">od 8 tyś / miesięcznie</span>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/spacer {"spacerHeight":35,"dividerColor":"palette7","dividerWidth":100,"uniqueID":"1793_68e3e9-b3"} -->
+<div class="wp-block-kadence-spacer aligncenter kt-block-spacer-1793_68e3e9-b3"><div class="kt-block-spacer kt-block-spacer-halign-center"><hr class="kt-divider"/></div></div>
+<!-- /wp:kadence/spacer -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_08af06-bf","color":"palette9","margin":["xs","","xxs",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette9","htmlTag":"p"} -->
+<p class="kt-adv-heading1793_08af06-bf wp-block-kadence-advancedheading has-theme-palette-9-color has-text-color" data-kb-block="kb-adv-heading1793_08af06-bf">Idealny dla zespołów, które chcą zdominować kanały społecznościowe. </p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|theme-palette9"}}}},"textColor":"theme-palette9"} -->
+<p class="has-theme-palette-9-color has-text-color has-link-color"><strong>Cel:</strong> Szybki wzrost rozpoznawalności i autorytetu liderów.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:kadence/spacer {"spacerHeight":35,"dividerColor":"palette7","dividerWidth":100,"uniqueID":"1793_5974b3-45"} -->
+<div class="wp-block-kadence-spacer aligncenter kt-block-spacer-1793_5974b3-45"><div class="kt-block-spacer kt-block-spacer-halign-center"><hr class="kt-divider"/></div></div>
+<!-- /wp:kadence/spacer -->
+
+<!-- wp:kadence/advancedheading {"level":4,"uniqueID":"1793_b64e93-e6","align":"left","color":"palette9","typography":"var( \u002d\u002dglobal-heading-font-family, inherit )","fontWeight":"400","margin":["","","xs",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"capitalize","colorClass":"theme-palette9","fontSize":[18,"",""],"fontHeight":[1,"",""]} -->
+<h4 class="kt-adv-heading1793_b64e93-e6 wp-block-kadence-advancedheading has-theme-palette-9-color has-text-color" data-kb-block="kb-adv-heading1793_b64e93-e6">Zakres (miesięcznie):</h4>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/iconlist {"listStyles":[{"size":["","",""],"sizeType":"px","lineHeight":["","",""],"lineType":"px","letterSpacing":"","family":"var( \u002d\u002dglobal-body-font-family, inherit )","google":false,"style":"normal","weight":"300","variant":"","subset":"","loadGoogle":true,"color":"palette9","textTransform":""}],"uniqueID":"1793_9a27cf-af","iconSize":[13,"",""],"icon":"fas_check-circle","width":3.5,"color":"palette9","borderRadius":50,"padding":1,"borderWidth":0,"style":"stacked"} -->
+<div class="wp-block-kadence-iconlist kt-svg-icon-list-items kt-svg-icon-list-items1793_9a27cf-af kt-svg-icon-list-columns-1 alignnone"><ul class="kt-svg-icon-list"><!-- wp:kadence/listitem {"uniqueID":"1793_1c83ac-2c"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_1c83ac-2c"><span data-name="USE_PARENT_DEFAULT_ICON" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text">Wszystko z pakietu CORE</span></li>
+<!-- /wp:kadence/listitem -->
+
+<!-- wp:kadence/listitem {"uniqueID":"1793_c107ff-1c"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_c107ff-1c"><span data-name="USE_PARENT_DEFAULT_ICON" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text">Większa "paczka" dystrybucyjna: <strong>10 klipów social media</strong></span></li>
+<!-- /wp:kadence/listitem -->
+
+<!-- wp:kadence/listitem {"uniqueID":"1793_de2066-2b"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_de2066-2b"><span data-name="USE_PARENT_DEFAULT_ICON" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text">Dedykowane miniatury i grafiki pod posty.</span></li>
+<!-- /wp:kadence/listitem -->
+
+<!-- wp:kadence/listitem {"uniqueID":"1793_d30644-8d"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_d30644-8d"><span data-name="USE_PARENT_DEFAULT_ICON" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text">Animowana oprawa wizualna serii (intro/outro/belki).</span></li>
+<!-- /wp:kadence/listitem -->
+
+<!-- wp:kadence/listitem {"uniqueID":"1793_9fb32b-24"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_9fb32b-24"><span data-name="USE_PARENT_DEFAULT_ICON" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text">Szybsza realizacja: do 5 dni roboczych</span></li>
+<!-- /wp:kadence/listitem --></ul></div>
+<!-- /wp:kadence/iconlist -->
+
+<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"1793_33c9ab-bb"} -->
+<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btns1793_33c9ab-bb"><!-- wp:kadence/singlebtn {"uniqueID":"1793_2c1557-e2","text":"Chcę GROWTH – umów konsultację","link":"https://flipside.pl/kontakt/","widthType":"full","margin":["xs","","",""],"tabletMargin":["","","","0"],"color":"palette2","background":"palette7","inheritStyles":"inherit","typography":[{"size":["","",""],"sizeType":"px","lineHeight":["","",""],"lineType":"","letterSpacing":[1,"",""],"letterType":"px","textTransform":"","family":"","google":"","style":"","weight":"","variant":"","subset":"","loadGoogle":true}]} /--></div>
+<!-- /wp:kadence/advancedbtn --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"background":"palette9","borderWidth":["","","",""],"borderRadius":[20,20,20,20],"uniqueID":"1793_7b28f0-d7","padding":["lg","lg","lg","lg"],"mobilePadding":["sm","sm","sm","sm"],"borderStyle":[{"top":["palette7","",1],"right":["palette7","",1],"bottom":["palette7","",1],"left":["palette7","",1],"unit":"px"}],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column1793_7b28f0-d7"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"level":3,"uniqueID":"1793_123072-45","align":"center","color":"palette1","typography":"var( \u002d\u002dglobal-heading-font-family, inherit )","margin":["","","sm",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","colorClass":"theme-palette1","fontSize":["md","",""],"fontHeight":[1.1,"",""]} -->
+<h3 class="kt-adv-heading1793_123072-45 wp-block-kadence-advancedheading has-theme-palette-1-color has-text-color" data-kb-block="kb-adv-heading1793_123072-45">Pakiet SCALE<br><br>Content Engine</h3>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_ce4fa9-18","align":"center","color":"palette1","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette1","htmlTag":"span","fontSize":["md","",""],"fontHeight":[1.2,"",""]} -->
+<span class="kt-adv-heading1793_ce4fa9-18 wp-block-kadence-advancedheading has-theme-palette-1-color has-text-color" data-kb-block="kb-adv-heading1793_ce4fa9-18">od 12 tyś / miesięcznie</span>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/spacer {"spacerHeight":35,"dividerColor":"palette6","dividerWidth":100,"uniqueID":"1793_7c0850-5b"} -->
+<div class="wp-block-kadence-spacer aligncenter kt-block-spacer-1793_7c0850-5b"><div class="kt-block-spacer kt-block-spacer-halign-center"><hr class="kt-divider"/></div></div>
+<!-- /wp:kadence/spacer -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_9b6eda-29","color":"palette5","margin":["xs","","xxs",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette5","htmlTag":"p"} -->
+<p class="kt-adv-heading1793_9b6eda-29 wp-block-kadence-advancedheading has-theme-palette-5-color has-text-color" data-kb-block="kb-adv-heading1793_9b6eda-29">dealny dla firm SaaS, które traktują wideo jako główny kanał sprzedaży i edukacji.</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:paragraph -->
+<p><strong>Cel:</strong> Całkowite oddelegowanie produkcji wideo do profesjonalnego partnera</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:kadence/spacer {"spacerHeight":35,"dividerColor":"palette6","dividerWidth":100,"uniqueID":"1793_cbbc0f-be"} -->
+<div class="wp-block-kadence-spacer aligncenter kt-block-spacer-1793_cbbc0f-be"><div class="kt-block-spacer kt-block-spacer-halign-center"><hr class="kt-divider"/></div></div>
+<!-- /wp:kadence/spacer -->
+
+<!-- wp:kadence/advancedheading {"level":4,"uniqueID":"1793_55a466-21","align":"left","color":"palette6","typography":"var( \u002d\u002dglobal-heading-font-family, inherit )","fontWeight":"400","margin":["","","xs",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"capitalize","colorClass":"theme-palette6","fontSize":[18,"",""],"fontHeight":[1,"",""]} -->
+<h4 class="kt-adv-heading1793_55a466-21 wp-block-kadence-advancedheading has-theme-palette-6-color has-text-color" data-kb-block="kb-adv-heading1793_55a466-21">Zakres (miesięcznie):</h4>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/iconlist {"listStyles":[{"size":["","",""],"sizeType":"px","lineHeight":["","",""],"lineType":"px","letterSpacing":"","family":"var( \u002d\u002dglobal-body-font-family, inherit )","google":false,"style":"normal","weight":"300","variant":"","subset":"","loadGoogle":true,"color":"palette5","textTransform":""}],"uniqueID":"1793_ed0ab4-68","iconSize":[13,"",""],"icon":"fas_check-circle","width":3.5,"color":"palette6","borderRadius":50,"padding":1,"borderWidth":0,"style":"stacked"} -->
+<div class="wp-block-kadence-iconlist kt-svg-icon-list-items kt-svg-icon-list-items1793_ed0ab4-68 kt-svg-icon-list-columns-1 alignnone"><ul class="kt-svg-icon-list"><!-- wp:kadence/listitem {"uniqueID":"1793_be9206-70"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_be9206-70"><span data-name="USE_PARENT_DEFAULT_ICON" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text">Wszystko z pakietu GROWTH.</span></li>
+<!-- /wp:kadence/listitem -->
+
+<!-- wp:kadence/listitem {"uniqueID":"1793_5ece30-24"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_5ece30-24"><span data-name="USE_PARENT_DEFAULT_ICON" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text">Dodatkowy dzień nagrań (np. wywiady z klientami lub demo produktu).</span></li>
+<!-- /wp:kadence/listitem -->
+
+<!-- wp:kadence/listitem {"uniqueID":"1793_e14fba-11"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_e14fba-11"><span data-name="USE_PARENT_DEFAULT_ICON" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text"><strong>Do 20 krótkich klipów/mies.</strong> z nagranego materiału.</span></li>
+<!-- /wp:kadence/listitem -->
+
+<!-- wp:kadence/listitem {"uniqueID":"1793_547715-65"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_547715-65"><span data-name="USE_PARENT_DEFAULT_ICON" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text">Wsparcie strategiczne: analiza wyników i planowanie kampanii wideo</span></li>
+<!-- /wp:kadence/listitem -->
+
+<!-- wp:kadence/listitem {"uniqueID":"1793_f95beb-4b"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_f95beb-4b"><span data-name="USE_PARENT_DEFAULT_ICON" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text">Opieka nad archiwum surowych materiałów (B-roll)</span></li>
+<!-- /wp:kadence/listitem --></ul></div>
+<!-- /wp:kadence/iconlist -->
+
+<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"1793_ae150a-3e"} -->
+<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btns1793_ae150a-3e"><!-- wp:kadence/singlebtn {"uniqueID":"1793_0a784f-16","text":"Porozmawiajmy o SCALE","link":"https://flipside.pl/kontakt/","widthType":"full","margin":["xs","","",""],"tabletMargin":["","","","0"],"inheritStyles":"inherit","typography":[{"size":["","",""],"sizeType":"px","lineHeight":["","",""],"lineType":"","letterSpacing":[1,"",""],"letterType":"px","textTransform":"","family":"","google":"","style":"","weight":"","variant":"","subset":"","loadGoogle":true}]} /--></div>
+<!-- /wp:kadence/advancedbtn --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"1793_b921b0-01","padding":["lg","","",""],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column1793_b921b0-01"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"1793_f151c1-5b","align":"center","color":"palette3","fontWeight":"inherit","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette3","fontSize":["lg","",""],"fontHeight":[1.2,"",""]} -->
+<h2 class="kt-adv-heading1793_f151c1-5b wp-block-kadence-advancedheading has-theme-palette-3-color has-text-color" data-kb-block="kb-adv-heading1793_f151c1-5b">Zastąp koszty etatu profesjonalnym zespołem produkcyjnym</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_84d7fc-a9","align":"center","color":"palette3","fontWeight":"inherit","margin":["","","sm",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette3","htmlTag":"p"} -->
+<p class="kt-adv-heading1793_84d7fc-a9 wp-block-kadence-advancedheading has-theme-palette-3-color has-text-color" data-kb-block="kb-adv-heading1793_84d7fc-a9">Budowanie wewnętrznego zespołu wideo w firmie Tech to proces, który pochłania czas i ogromne budżety. Rekrutacja specjalisty, zakup sprzętu klasy kinowej oraz zarządzanie produkcją to wyzwania, które odciągają Cię od skalowania biznesu.</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_6ef369-28","align":"center","color":"palette3","fontWeight":"inherit","margin":["","","sm",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette3","htmlTag":"p"} -->
+<p class="kt-adv-heading1793_6ef369-28 wp-block-kadence-advancedheading has-theme-palette-3-color has-text-color" data-kb-block="kb-adv-heading1793_6ef369-28">Wybierając Flipside, zyskujesz <strong>„Zewnętrzny Dział Wideo”</strong> – model współpracy, który łączy elastyczność freelancera z zapleczem dużego studia.</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"1793_2b3691-e6","tabletLayout":"row","columnGutter":"wider","tabletGutter":"default","customGutter":[64,32,""],"colLayout":"equal","bgColor":"palette9","align":"full","verticalAlignment":"middle","tabletPadding":["lg","","lg",""],"inheritMaxWidth":true,"bgColorClass":"theme-palette9","padding":["md","","lg",""],"kbVersion":2} -->
+<!-- wp:kadence/column {"id":2,"borderWidth":["","","",""],"uniqueID":"1793_6564d7-1f","textAlign":["left","",""],"direction":["vertical","",""],"gutter":[0,"",""],"gutterVariable":["custom","",""],"kbVersion":2,"className":"inner-column-2"} -->
+<div class="wp-block-kadence-column kadence-column1793_6564d7-1f kb-section-dir-vertical inner-column-2"><div class="kt-inside-inner-col"><!-- wp:shortcode -->
+[lyte id="iIwinVPAUY4" /]
+<!-- /wp:shortcode --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"1793_f3e8ee-e8","textAlign":["left","",""],"direction":["vertical","",""],"verticalAlignment":"middle","height":[null,"",""],"kbVersion":2,"className":"inner-column-1"} -->
+<div class="wp-block-kadence-column kadence-column1793_f3e8ee-e8 kb-section-dir-vertical inner-column-1"><div class="kt-inside-inner-col"><!-- wp:kadence/iconlist {"listStyles":[{"size":["md","",""],"sizeType":"px","lineHeight":["","",""],"lineType":"px","letterSpacing":"","family":"","google":false,"style":"","weight":"","variant":"","subset":"","loadGoogle":true,"color":"palette3","textTransform":""}],"listGap":24,"listLabelGap":24,"uniqueID":"1793_e4964f-25","mobileListMargin":["0","","",""],"mobileListPadding":["0","","",""],"iconAlign":"top","iconSize":[null,"",""],"icon":"fe_check","color":"palette5"} -->
+<div class="wp-block-kadence-iconlist kt-svg-icon-list-items kt-svg-icon-list-items1793_e4964f-25 kt-svg-icon-list-columns-1 alignnone kt-list-icon-aligntop"><ul class="kt-svg-icon-list"><!-- wp:kadence/listitem {"uniqueID":"1793_65d199-44","icon":"fe_check"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_65d199-44"><span data-name="fe_check" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text"><strong><strong>Brak kosztów stałych</strong></strong> - nie inwestujesz w sprzęt (nagrywamy na Blackmagic 6K) ani w szkolenia pracowników. Płacisz za realny efekt.</span></li>
+<!-- /wp:kadence/listitem -->
+
+<!-- wp:kadence/listitem {"uniqueID":"1793_a73e67-d4","icon":"fe_check"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_a73e67-d4"><span data-name="fe_check" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text"><strong><strong>Gotowość od pierwszego dnia</strong></strong> - mamy wypracowane procesy dla SaaS – od tworzenia tutoriali, przez vlogi eksperckie, aż po profesjonalne podcasty.</span></li>
+<!-- /wp:kadence/listitem -->
+
+<!-- wp:kadence/listitem {"uniqueID":"1793_eb2609-cf","icon":"fe_check"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_eb2609-cf"><span data-name="fe_check" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text"><strong><strong>Skalowalność:</strong></strong> - w jednym miesiącu potrzebujesz serii 10 tutoriali, a w kolejnym tylko jednego vloga? Nasz model współpracy dopasowuje się do Twojego sprintu marketingowego.</span></li>
+<!-- /wp:kadence/listitem --></ul></div>
+<!-- /wp:kadence/iconlist --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"1793_58ae4c-60","mobileRowGutter":"none","customRowGutter":["","",0],"colLayout":"equal","bgColor":"palette7","align":"full","tabletPadding":["","","lg",""],"inheritMaxWidth":true,"bgColorClass":"theme-palette7","padding":["xl","","xl",""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"1793_ef5d91-76","mobilePadding":["","","0",""],"mobileMargin":["","","0",""],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column1793_ef5d91-76"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"1793_3fd51d-43","align":"center","color":"palette3","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette3","fontSize":[30,"",""],"fontHeight":[1.2,"",""],"fontHeightType":"em","maxWidth":[600,"",""]} -->
+<h2 class="kt-adv-heading1793_3fd51d-43 wp-block-kadence-advancedheading has-theme-palette-3-color has-text-color" data-kb-block="kb-adv-heading1793_3fd51d-43">Własne studio w cenie współpracy.</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/iconlist {"listStyles":[{"size":["md","",""],"sizeType":"px","lineHeight":["","",""],"lineType":"px","letterSpacing":"","family":"","google":false,"style":"","weight":"","variant":"","subset":"","loadGoogle":true,"color":"palette3","textTransform":""}],"listGap":24,"listLabelGap":24,"uniqueID":"1793_9af104-22","mobileListMargin":["0","","",""],"mobileListPadding":["0","","",""],"iconAlign":"top","iconSize":[null,"",""],"icon":"fe_check","color":"palette5"} -->
+<div class="wp-block-kadence-iconlist kt-svg-icon-list-items kt-svg-icon-list-items1793_9af104-22 kt-svg-icon-list-columns-1 alignnone kt-list-icon-aligntop"><ul class="kt-svg-icon-list"><!-- wp:kadence/listitem {"uniqueID":"1793_d8a0f3-98","icon":"fe_check"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_d8a0f3-98"><span data-name="fe_check" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text">Jako nasz stały partner zyskujesz priorytetowy dostęp do studia podcastowego przy ul. Januszowickiej 5.</span></li>
+<!-- /wp:kadence/listitem -->
+
+<!-- wp:kadence/listitem {"uniqueID":"1793_19a471-74","icon":"fe_check"} -->
+<li class="wp-block-kadence-listitem kt-svg-icon-list-item-wrap kt-svg-icon-list-item-1793_19a471-74"><span data-name="fe_check" data-stroke="USE_PARENT_DEFAULT_WIDTH" data-class="kt-svg-icon-list-single" class="kadence-dynamic-icon"></span><span class="kt-svg-icon-list-text">Nagrania w jakości Blackmagic 6K, telepromptery i realizacja montażu na miejscu – to wszystko jest częścią Twojego abonamentu, bez dodatkowych faktur za wynajem sali.</span></li>
+<!-- /wp:kadence/listitem --></ul></div>
+<!-- /wp:kadence/iconlist -->
+
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://flipside.pl/studio-podcastowe-wroclaw/">Zobacz Studio</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"id":2,"borderWidth":["","","",""],"uniqueID":"1793_9249fe-26","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column1793_9249fe-26"><div class="kt-inside-inner-col"><!-- wp:shortcode -->
+[lyte id="o35Fs-Ik9FA&t" /]
+<!-- /wp:shortcode --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"1793_28fd08-36","tabletLayout":"row","columnGutter":"wider","tabletGutter":"default","customGutter":[64,32,""],"colLayout":"equal","bgColor":"palette9","bgImg":"undefined","bgImgID":2866,"overlay":"palette9","overlayFirstOpacity":1,"overlayOpacity":85,"align":"full","verticalAlignment":"bottom","tabletPadding":["lg","","lg",""],"inheritMaxWidth":true,"bgColorClass":"theme-palette9","padding":["xl","","xl",""],"mobilePadding":["","xs","","xs"],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"1793_f8412c-93","textAlign":["left","",""],"direction":["vertical","",""],"verticalAlignment":"bottom","height":[null,"",""],"kbVersion":2,"className":"inner-column-1"} -->
+<div class="wp-block-kadence-column kadence-column1793_f8412c-93 kb-section-dir-vertical inner-column-1"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"1793_18fcc7-9b","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[32,"",""]} -->
+<h2 class="kt-adv-heading1793_18fcc7-9b wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading1793_18fcc7-9b">FAQ — Najczęstsze pytania</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/accordion {"uniqueID":"1793_07928b-3d","paneCount":9,"openPane":3,"contentBgColor":"rgba(255,255,255,0)","contentBorderStyle":[{"top":["","",0],"right":["","",0],"bottom":["","",0],"left":["","",0],"unit":"px"}],"contentPadding":["sm","sm","sm","0"],"titleStyles":[{"size":[18,"",""],"sizeType":"px","lineHeight":[1.2,"",""],"lineType":"","family":"","google":false,"style":"normal","weight":"600","variant":"","subset":"","loadGoogle":true,"padding":[15,20,15,0],"color":"palette3","background":"rgba(251,246,246,0.01)","border":["","","",""],"borderRadius":["","","",""],"borderWidth":["","","",""],"colorHover":"palette3","backgroundHover":"rgba(255,255,255,0)","borderHover":["","","",""],"colorActive":"palette3","backgroundActive":"rgba(255,255,255,0)","borderActive":["","","",""],"textTransform":""}],"titleBorder":[{"top":["","",""],"right":["","",""],"bottom":["palette6","",1],"left":["","",""],"unit":"px"}],"titleBorderHover":[{"top":["","",""],"right":["","",""],"bottom":["palette6","",1],"left":["","",""],"unit":"px"}],"titleBorderActive":[{"top":["","",""],"right":["","",""],"bottom":["palette6","",1],"left":["","",""],"unit":"px"}],"titleBorderRadius":[0,0,0,0],"iconColor":{"standard":"palette3","active":"palette3","hover":"palette3"},"iconSide":"left"} -->
+<div class="wp-block-kadence-accordion alignnone"><div class="kt-accordion-wrap kt-accordion-id1793_07928b-3d kt-accordion-has-9-panes kt-active-pane-3 kt-accordion-block kt-pane-header-alignment-left kt-accodion-icon-style-basic kt-accodion-icon-side-left" style="max-width:none"><div class="kt-accordion-inner-wrap" data-allow-multiple-open="false" data-start-open="3"><!-- wp:kadence/pane {"id":4,"uniqueID":"1793_a21c26-b9"} -->
+<div class="wp-block-kadence-pane kt-accordion-pane kt-accordion-pane-4 kt-pane1793_a21c26-b9"><div class="kt-accordion-header-wrap"><button class="kt-blocks-accordion-header kt-acccordion-button-label-show" type="button"><span class="kt-blocks-accordion-title-wrap"><span class="kt-blocks-accordion-title"><strong>Czy muszę podpisywać umowę abonamentową, czy mogę zlecić jeden film?</strong></span></span><span class="kt-blocks-accordion-icon-trigger"></span></button></div><div class="kt-accordion-panel"><div class="kt-accordion-panel-inner"><!-- wp:kadence/advancedheading {"uniqueID":"1793_4fff49-0c","fontWeight":"normal","margin":["",null,"",null],"markFontWeight":"regular","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p"} -->
+<p class="kt-adv-heading1793_4fff49-0c wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading1793_4fff49-0c">Oczywiście, że możesz zlecić jeden film! Wiele firm zaczyna współpracę z nami od pojedynczego projektu (np. explainer video lub relacji z eventu), aby sprawdzić naszą jakość. Abonament to opcja dla tych, którzy potrzebują regularności, ale jesteśmy otwarci na każde wyzwanie wideo.</p>
+<!-- /wp:kadence/advancedheading --></div></div></div>
+<!-- /wp:kadence/pane -->
+
+<!-- wp:kadence/pane {"id":8,"uniqueID":"1793_68d31e-6a"} -->
+<div class="wp-block-kadence-pane kt-accordion-pane kt-accordion-pane-8 kt-pane1793_68d31e-6a"><div class="kt-accordion-header-wrap"><button class="kt-blocks-accordion-header kt-acccordion-button-label-show" type="button"><span class="kt-blocks-accordion-title-wrap"><span class="kt-blocks-accordion-title"><strong>Czy w cenie są dojazdy do biura klienta?</strong></span></span><span class="kt-blocks-accordion-icon-trigger"></span></button></div><div class="kt-accordion-panel"><div class="kt-accordion-panel-inner"><!-- wp:kadence/advancedheading {"uniqueID":"1793_8f14b0-6f","fontWeight":"normal","margin":["",null,"",null],"markFontWeight":"regular","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p"} -->
+<p class="kt-adv-heading1793_8f14b0-6f wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading1793_8f14b0-6f">Tak, na terenie Wrocławia dojazd jest w pakiecie</p>
+<!-- /wp:kadence/advancedheading --></div></div></div>
+<!-- /wp:kadence/pane -->
+
+<!-- wp:kadence/pane {"id":9,"uniqueID":"1793_84ef0f-26"} -->
+<div class="wp-block-kadence-pane kt-accordion-pane kt-accordion-pane-9 kt-pane1793_84ef0f-26"><div class="kt-accordion-header-wrap"><button class="kt-blocks-accordion-header kt-acccordion-button-label-show" type="button"><span class="kt-blocks-accordion-title-wrap"><span class="kt-blocks-accordion-title"><strong>Czy mogę zrezygnować po miesiącu?</strong></span></span><span class="kt-blocks-accordion-icon-trigger"></span></button></div><div class="kt-accordion-panel"><div class="kt-accordion-panel-inner"><!-- wp:kadence/advancedheading {"uniqueID":"1793_0ebe97-ce","fontWeight":"normal","margin":["",null,"",null],"markFontWeight":"regular","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p"} -->
+<p class="kt-adv-heading1793_0ebe97-ce wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading1793_0ebe97-ce">Tak, działamy w elastycznym modelu miesięcznym</p>
+<!-- /wp:kadence/advancedheading --></div></div></div>
+<!-- /wp:kadence/pane -->
+
+<!-- wp:kadence/pane {"id":7,"uniqueID":"1793_f623a3-f2"} -->
+<div class="wp-block-kadence-pane kt-accordion-pane kt-accordion-pane-7 kt-pane1793_f623a3-f2"><div class="kt-accordion-header-wrap"><button class="kt-blocks-accordion-header kt-acccordion-button-label-show" type="button"><span class="kt-blocks-accordion-title-wrap"><span class="kt-blocks-accordion-title"><strong>Co jeśli nie wykorzystam wszystkich filmów w miesiącu?</strong></span></span><span class="kt-blocks-accordion-icon-trigger"></span></button></div><div class="kt-accordion-panel"><div class="kt-accordion-panel-inner"><!-- wp:kadence/advancedheading {"uniqueID":"1793_62d336-b4","fontWeight":"normal","margin":["",null,"",null],"markFontWeight":"regular","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p"} -->
+<p class="kt-adv-heading1793_62d336-b4 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading1793_62d336-b4">Przechodzą na kolejny miesiąc lub zamieniamy je na inne formaty</p>
+<!-- /wp:kadence/advancedheading --></div></div></div>
+<!-- /wp:kadence/pane --></div></div></div>
+<!-- /wp:kadence/accordion --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"1793_411c03-94","textAlign":["left","",""],"direction":["vertical","",""],"verticalAlignment":"bottom","height":[null,"",""],"kbVersion":2,"className":"inner-column-1"} -->
+<div class="wp-block-kadence-column kadence-column1793_411c03-94 kb-section-dir-vertical inner-column-1"><div class="kt-inside-inner-col"><!-- wp:kadence/accordion {"uniqueID":"1793_ab40cc-87","paneCount":8,"openPane":3,"textColor":"palette3","contentBgColor":"palette9","contentBorderStyle":[{"top":["","",0],"right":["","",0],"bottom":["","",0],"left":["","",0],"unit":"px"}],"contentPadding":["sm","sm","sm","0"],"titleStyles":[{"size":[18,"",""],"sizeType":"px","lineHeight":[1.2,"",""],"lineType":"","family":"","google":false,"style":"normal","weight":"600","variant":"","subset":"","loadGoogle":true,"padding":[15,10,15,10],"color":"palette3","background":"palette9","border":["","","",""],"borderRadius":["","","",""],"borderWidth":["","","",""],"colorHover":"palette3","backgroundHover":"palette9","borderHover":["","","",""],"colorActive":"palette3","backgroundActive":"palette9","borderActive":["","","",""],"textTransform":""}],"titleBorder":[{"top":["","",""],"right":["","",""],"bottom":["palette7","",1],"left":["","",""],"unit":"px"}],"titleBorderHover":[{"top":["","",""],"right":["","",""],"bottom":["palette7","",1],"left":["","",""],"unit":"px"}],"titleBorderActive":[{"top":["","",""],"right":["","",""],"bottom":["palette7","",1],"left":["","",""],"unit":"px"}],"titleBorderRadius":[0,0,0,0],"iconColor":{"standard":"palette3","active":"palette3","hover":"palette3"},"iconSide":"left"} -->
+<div class="wp-block-kadence-accordion alignnone"><div class="kt-accordion-wrap kt-accordion-id1793_ab40cc-87 kt-accordion-has-8-panes kt-active-pane-3 kt-accordion-block kt-pane-header-alignment-left kt-accodion-icon-style-basic kt-accodion-icon-side-left" style="max-width:none"><div class="kt-accordion-inner-wrap" data-allow-multiple-open="false" data-start-open="3"><!-- wp:kadence/pane {"id":4,"uniqueID":"1793_7ebf8d-c7"} -->
+<div class="wp-block-kadence-pane kt-accordion-pane kt-accordion-pane-4 kt-pane1793_7ebf8d-c7"><div class="kt-accordion-header-wrap"><button class="kt-blocks-accordion-header kt-acccordion-button-label-show" type="button"><span class="kt-blocks-accordion-title-wrap"><span class="kt-blocks-accordion-title"><strong>Kto jest właścicielem praw autorskich?</strong></span></span><span class="kt-blocks-accordion-icon-trigger"></span></button></div><div class="kt-accordion-panel"><div class="kt-accordion-panel-inner"><!-- wp:kadence/advancedheading {"uniqueID":"1793_629c49-97","fontWeight":"normal","margin":["",20,"",20],"markFontWeight":"regular","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p"} -->
+<p class="kt-adv-heading1793_629c49-97 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading1793_629c49-97">Ty. Przekazujemy pełne prawa majątkowe po opłaceniu faktury.</p>
+<!-- /wp:kadence/advancedheading --></div></div></div>
+<!-- /wp:kadence/pane -->
+
+<!-- wp:kadence/pane {"id":7,"uniqueID":"1793_6df267-c4"} -->
+<div class="wp-block-kadence-pane kt-accordion-pane kt-accordion-pane-7 kt-pane1793_6df267-c4"><div class="kt-accordion-header-wrap"><button class="kt-blocks-accordion-header kt-acccordion-button-label-show" type="button"><span class="kt-blocks-accordion-title-wrap"><span class="kt-blocks-accordion-title"><strong>Czy pomagacie w wymyślaniu tematów?</strong></span></span><span class="kt-blocks-accordion-icon-trigger"></span></button></div><div class="kt-accordion-panel"><div class="kt-accordion-panel-inner"><!-- wp:kadence/advancedheading {"uniqueID":"1793_89899c-50","fontWeight":"normal","margin":["",20,"",20],"markFontWeight":"regular","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p"} -->
+<p class="kt-adv-heading1793_89899c-50 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading1793_89899c-50">Tak, to kluczowy element Sprint Planningu.</p>
+<!-- /wp:kadence/advancedheading --></div></div></div>
+<!-- /wp:kadence/pane --></div></div></div>
+<!-- /wp:kadence/accordion --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"1793_798f00-72","colLayout":"equal","bgColor":"palette2","overlayOpacity":26,"overlayBlendMode":"multiply","align":"full","topSepColor":"palette2","topSepHeight":0,"bottomSep":"","inheritMaxWidth":true,"bgColorClass":"theme-palette2","gradient":"linear-gradient(135deg,var(\u002d\u002dglobal-palette9,#ffffff) 41%,var(\u002d\u002dglobal-palette7,#eef2f5) 100%)","padding":["lg","","xl",""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"1793_e1421e-76","textAlign":["center","",""],"justifyContent":["center","",""],"verticalAlignment":"middle","padding":["","lg","",""],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column1793_e1421e-76"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"1793_818426-e5","align":"center","color":"palette9","margin":["","","0",""],"padding":["","","sm",""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette9","fontSize":["lg","",""],"fontHeight":[1.2,"",""]} -->
+<h2 class="kt-adv-heading1793_818426-e5 wp-block-kadence-advancedheading has-theme-palette-9-color has-text-color" data-kb-block="kb-adv-heading1793_818426-e5">Zmień swój wideo-marketing w system, który zarabia</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"1793_ca16bf-b3","align":"center","color":"palette9","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"colorClass":"theme-palette9","htmlTag":"p"} -->
+<p class="kt-adv-heading1793_ca16bf-b3 wp-block-kadence-advancedheading has-theme-palette-9-color has-text-color" data-kb-block="kb-adv-heading1793_ca16bf-b3">Masz pytania dotyczące pakietów? A może Twój projekt wymaga indywidualnego podejścia?</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:paragraph {"align":"center","style":{"elements":{"link":{"color":{"text":"var:preset|color|theme-palette9"}}}},"textColor":"theme-palette9"} -->
+<p class="has-text-align-center has-theme-palette-9-color has-text-color has-link-color">Nie szukaj „wykonawcy”, znajdź partnera, który rozumie Twój produkt. Umówmy się na <strong>bezpłatną, 20-minutową konsultację strategiczną</strong>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"align":"center","style":{"elements":{"link":{"color":{"text":"var:preset|color|theme-palette9"}}}},"textColor":"theme-palette9"} -->
+<p class="has-text-align-center has-theme-palette-9-color has-text-color has-link-color">Adres Flipside Studio: <br>ul. Januszowicka 5, 53-135 Wrocław <br>(Budynek TriQube)<br>Tel.: +48 509 846 451<br>E-mail: kontakt@flipside.pl<br></p>
+<!-- /wp:paragraph --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"id":2,"borderWidth":["","","",""],"uniqueID":"1793_9e46b2-c0","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column1793_9e46b2-c0"><div class="kt-inside-inner-col"><!-- wp:kadence/form {"uniqueID":"1793_1d46ab-44","postID":"1793","hAlign":"center","fields":[{"label":"Imię i Nazwisko","showLabel":true,"placeholder":"","default":"","description":"","rows":4,"options":[{"value":"","label":""}],"multiSelect":false,"inline":false,"showLink":false,"min":"","max":"","type":"text","required":false,"width":["80","",""],"auto":"","errorMessage":"","requiredMessage":"","slug":"","ariaLabel":""},{"label":"Adres e-mail","showLabel":true,"placeholder":"","default":"","description":"","rows":4,"options":[{"value":"","label":""}],"multiSelect":false,"inline":false,"showLink":false,"min":"","max":"","type":"email","required":false,"width":["80","",""],"auto":"","errorMessage":"","requiredMessage":"","slug":"","ariaLabel":""},{"label":"Numer telefonu","showLabel":true,"placeholder":"","default":"","rows":4,"options":[],"multiSelect":false,"inline":false,"showLink":false,"min":"","max":"","type":"tel","required":false,"width":["80","",""],"auto":"","errorMessage":"","requiredMessage":""},{"label":"Twoja wiadomość","showLabel":true,"placeholder":"","default":"Podaj: typ firmy, cel, format i termin.","description":"","rows":4,"options":[{"value":"","label":""}],"multiSelect":false,"inline":false,"showLink":false,"min":"","max":"","type":"textarea","required":true,"width":["80","",""],"auto":"","errorMessage":"","requiredMessage":"","slug":"","ariaLabel":""}],"messages":[{"success":"Dziękujemy! Wiadomość została wysłana.","error":"","required":"","invalid":"","recaptchaerror":"","preError":""}],"style":[{"showRequired":true,"size":"standard","deskPadding":["","","",""],"tabletPadding":["","","",""],"mobilePadding":["","","",""],"color":"palette4","requiredColor":"","background":"palette9","border":"palette6","backgroundOpacity":1,"borderOpacity":1,"borderRadius":"","borderWidth":["","","",""],"colorActive":"","backgroundActive":"","borderActive":"","backgroundActiveOpacity":1,"borderActiveOpacity":1,"gradient":["#999999",1,0,100,"linear",180,"center center"],"gradientActive":["#777777",1,0,100,"linear",180,"center center"],"backgroundType":"solid","backgroundActiveType":"solid","boxShadow":[false,"#000000",0.2,1,1,2,0,false],"boxShadowActive":[false,"#000000",0.4,2,2,3,0,false],"fontSize":["","",""],"fontSizeType":"px","lineHeight":["","",""],"lineType":"px","rowGap":"","rowGapType":"px","gutter":"","gutterType":"px","tabletRowGap":"","mobileRowGap":"","tabletGutter":"","mobileGutter":""}],"labelFont":[{"color":"palette3","size":["","",""],"sizeType":"px","lineHeight":["","",""],"lineType":"px","letterSpacing":"","textTransform":"","family":"","google":"","style":"","weight":"","variant":"","subset":"","loadGoogle":true,"padding":["","","",""],"margin":["","","",""]}],"submit":[{"label":"Wyślij wiadomość","width":["100","",""],"size":"standard","widthType":"auto","fixedWidth":["","",""],"align":["","",""],"deskPadding":["","","",""],"tabletPadding":["","","",""],"mobilePadding":["","","",""],"color":"","background":"","border":"","backgroundOpacity":1,"borderOpacity":1,"borderRadius":"","borderWidth":["","","",""],"colorHover":"","backgroundHover":"","borderHover":"","backgroundHoverOpacity":1,"borderHoverOpacity":1,"icon":"","iconSide":"right","iconHover":false,"cssClass":"","gradient":["#999999",1,0,100,"linear",180,"center center"],"gradientHover":["#777777",1,0,100,"linear",180,"center center"],"btnStyle":"basic","btnSize":"standard","backgroundType":"solid","backgroundHoverType":"solid","boxShadow":[false,"#000000",0.2,1,1,2,0,false],"boxShadowHover":[false,"#000000",0.4,2,2,3,0,false]}],"recaptcha":true} -->
+<div class="wp-block-kadence-form kadence-form-1793_1d46ab-44 kb-form-wrap kb-form-align-center"><form class="kb-form" action="" method="post"><div class="kadence-blocks-form-field kb-field-desk-width-80 kb-input-size-standard"><label for="kb_field_1793_1d46ab-44_0">Imię i Nazwisko</label><input name="kb_field_0" id="kb_field_1793_1d46ab-44_0" data-label="Imię i Nazwisko" type="text" placeholder="" value="" data-type="text" class="kb-field kb-text-style-field kb-text-field kb-field-0"/></div><div class="kadence-blocks-form-field kb-form-field-1 kb-field-desk-width-80 kb-input-size-standard"><label for="kb_field_1793_1d46ab-44_1">Adres e-mail</label><input name="kb_field_1" id="kb_field_1793_1d46ab-44_1" data-label="Adres e-mail" type="email" placeholder="" value="" data-type="email" class="kb-field kb-text-style-field kb-email-field kb-field-1"/></div><div class="kadence-blocks-form-field kb-form-field-2 kb-field-desk-width-80 kb-input-size-standard"><label for="kb_field_1793_1d46ab-44_2">Numer telefonu</label><input name="kb_field_2" id="kb_field_1793_1d46ab-44_2" data-label="Numer telefonu" type="tel" placeholder="" value="" data-type="tel" class="kb-field kb-text-style-field kb-tel-field kb-field-2"/></div><div class="kadence-blocks-form-field kb-form-field-3 kb-field-desk-width-80 kb-input-size-standard"><label for="kb_field_1793_1d46ab-44_3">Twoja wiadomość<span class="required">*</span></label><textarea name="kb_field_3" id="kb_field_1793_1d46ab-44_3" data-label="Twoja wiadomość" type="textarea" placeholder="" data-type="textarea" class="kb-field kb-text-style-field kb-textarea-field kb-field-3" rows="4" data-required="yes">Podaj: typ firmy, cel, format i termin.</textarea></div><input type="hidden" name="_kb_form_id" value="1793_1d46ab-44"/><input type="hidden" name="_kb_form_post_id" value="1793"/><input type="hidden" name="action" value="kb_process_ajax_submit"/><input type="hidden" name="recaptcha_response" class="kb_recaptcha_response kb_recaptcha_1793_1d46ab-44"/><input class="kadence-blocks-field verify" type="text" name="_kb_verify_email" autocomplete="off" aria-hidden="true" placeholder="Email" tabindex="-1"/><div class="kadence-blocks-form-field kb-submit-field kb-field-desk-width-100"><button class="kb-forms-submit button kb-button-size-standard kb-button-width-auto">Wyślij wiadomość</button></div></form></div>
+<!-- /wp:kadence/form --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->
